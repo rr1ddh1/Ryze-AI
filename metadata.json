@@ -1,0 +1,8 @@
+{
+  "name": "Ryze",
+  "description": "The Night Enquiry Fix for private schools and preschools. A WhatsApp bot that answers parents at any hour with your fees, age limits, and admission steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
